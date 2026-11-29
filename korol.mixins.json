@@ -1,0 +1,8 @@
+{
+ "required": true,
+ "package": "ru.korol.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "mixins": ["PlayerMixin", "UpgraderMenuMixin", "ItemEntityMixin"],
+ "client": ["client.AvatarRendererMixin", "client.PlayerModelMixin"],
+ "injectors": {"defaultRequire": 1}
+}

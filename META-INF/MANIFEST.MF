@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Fabric-Loom-Client-Only-Entries: ru/korol/mixin/client/PlayerModelMixin.
+ class;ru/korol/mixin/client/AvatarRendererMixin.class;ru/korol/client/C
+ artRenderer$State.class;ru/korol/client/KorolClient.class;ru/korol/clie
+ nt/Body.class;ru/korol/client/StaffRenderer.class;ru/korol/client/Banne
+ r.class;ru/korol/client/StaffRenderer$State.class;ru/korol/client/CartR
+ enderer.class;ru/korol/client/CartModel.class;ru/korol/client/StaffRend
+ erer$Model.class
+Fabric-Loom-Split-Environment: true
+Fabric-Mapping-Namespace: official
+Fabric-Gradle-Version: 9.8.2
+Fabric-Loom-Version: 1.19.3
+Fabric-Mixin-Compile-Extensions-Version: 0.6.0
+Fabric-Minecraft-Version: 26.3
+Fabric-Tiny-Remapper-Version: 0.15.0
+Fabric-Loader-Version: 0.19.5
+Fabric-Mixin-Version: 0.17.4+mixin.0.8.7
+Fabric-Mixin-Group: net.fabricmc
+

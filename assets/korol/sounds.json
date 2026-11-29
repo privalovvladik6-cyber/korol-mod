@@ -1,0 +1,12 @@
+{
+  "fanfare": {"sounds": ["korol:fanfare"], "subtitle": "Фанфары Короля"},
+  "whip": {"sounds": ["korol:whip"], "subtitle": "Щёлкает плётка"},
+  "whistle": {"sounds": ["korol:whistle"], "subtitle": "Свисток стражи"},
+  "sad": {"sounds": ["korol:sad"], "subtitle": "Грустный тромбон"},
+  "chop": {"sounds": ["korol:chop"], "subtitle": "ВЖУХ!"},
+  "pliers": {"sounds": ["korol:pliers"], "subtitle": "Клацают щипцы"},
+  "pop": {"sounds": ["korol:pop"], "subtitle": "Чпок"},
+  "sneeze": {"sounds": ["korol:sneeze"], "subtitle": "Король чихает"},
+  "laugh": {"sounds": ["korol:laugh"], "subtitle": "Король смеётся"},
+  "snore": {"sounds": ["korol:snore"], "subtitle": "Король храпит"}
+}

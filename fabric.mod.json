@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "id": "korol",
+ "version": "1.0.0",
+ "name": "Король Рахит Третий",
+ "description": "Король Рахит Третий правит вашим миром: каждые 3 минуты новый абсурдный указ, курица-доносчица, повозка с надсмотрщиком, тюрьма, площадь позора и финал в тронном зале. Для 1–2 игроков.",
+ "authors": [
+  "xleafxup"
+ ],
+ "license": "All Rights Reserved",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "ru.korol.Korol"
+  ],
+  "client": [
+   "ru.korol.client.KorolClient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.19.5",
+  "minecraft": "~26.3",
+  "java": ">=25",
+  "fabric-api": "*"
+ },
+ "mixins": [
+  "korol.mixins.json"
+ ],
+ "icon": "assets/korol/icon.png",
+ "suggests": {
+  "upgrader": "*"
+ }
+}
